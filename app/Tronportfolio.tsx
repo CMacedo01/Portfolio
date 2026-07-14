@@ -553,7 +553,7 @@ function ProjectsSection() {
 
 const RESUME = {
   education: [
-    { period: '2022 – 2026', institution: 'Texas A&M University', degree: 'B.S. Computer Science', detail: 'Minor in Statistics · GPA 3.7 / 4.0' },
+    { period: '2022 – 2026', institution: 'Texas A&M University', degree: 'B.S. Computer Science', detail: 'GPA 3.7 / 4.0' },
   ],
   experience: [
     { period: 'Summer 2025', company: 'Albemarle', role: 'Data Engineering Intern', bullets: [
@@ -563,6 +563,13 @@ const RESUME = {
     ]},
   ],
   projects: [
+    { title: 'Around Town', period: 'Spring 2026', stack: ['Next.js, Typescript, Supabase, PostgreSQL, Vercel'], bullets: [
+      'Constructed an analytics pipeline using Supabase Edge Functions and cron-driven snapshot aggregation, computing per-business daily metrics and a tiered scoring system for platform discovery rankings',
+      'Designed an append-only transaction ledger as the platform`s source of truth, with all downstream analytics derived and fully rebuildable from raw transaction history',
+      'Engineered a reproducible simulation framework to stress-test the platform`s scoring and exposure algorithms against synthetic populations, validating algorithm robustness before production rollout'
+    ]
+
+    },
     { title: 'Nourish', period: 'Spring 2026', stack: ['Supabase', 'Expo', 'CI/CD', 'PostgreSQL'], bullets: [
       'Engineered a multi-provider authentication system integrating Email and Google OAuth via Supabase Auth, enforcing row-level security (RLS) policies to guarantee strict per-user data isolation at the database layer',
       'Developed CI/CD pipelines using GitHub actions and cloud deployment workflows, reducing release latency by 60%',
